@@ -1,4 +1,4 @@
-# Irish Weather Analysis
+# Rainfall persistence in Ballyhaise, Ireland
 
 **At Ballyhaise, rain followed 82.74% of wet days and 43.00% of dry days.** The gap persisted in every month, even as the seasonal chance of rain changed.
 
@@ -41,9 +41,11 @@ in `data/raw/dly675.csv`. Git ignores this local copy.
 
 ## Setup
 
-From `02-irish-weather-analysis/` with Python 3.14 and Git Bash on Windows, run
+With Python 3.14 and Git Bash on Windows, clone the repository and prepare the environment. If you already have a clone, start in its root and skip the first two commands.
 
 ```bash
+git clone https://github.com/daraln/rainfall-persistence.git
+cd rainfall-persistence
 python -m venv .venv
 source .venv/Scripts/activate
 python -m pip install -r requirements.txt
@@ -53,6 +55,13 @@ python src/download_data.py
 The script skips the download if the file already exists.
 Open the [notebook](notebooks/01-weather-analysis.ipynb) in VS Code
 and select the project's `.venv` as the kernel.
- Run all cells in order from the notebook directory to regenerate the charts in `figures/`.
+Run all cells in order with `notebooks/` as the working directory. Charts appear inline. To update the three tracked PNGs in `figures/`, set `SAVE_FIGURES = True` in the first code cell, rerun the notebook, then restore the default `False` before saving.
 
 The source updates monthly. For an exact comparison, the CSV used here has SHA-256 `39eeea970aef87330556c2817a1a9f428eea71ab5cb137e08079762aa9de4dd6`. A later download may change the results. The written interpretation refers to the period above.
+
+
+### Data attribution
+
+Copyright Met Éireann. Source: [met.ie](https://www.met.ie/) · [Ballyhaise daily data](https://data.gov.ie/dataset/ballyhaise-daily-data). The observations are published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+The download preserves the CSV unchanged. This analysis selects rainfall records, restores missing dates and derives daily classifications, statistics and charts. Met Éireann accepts no liability for errors, omissions, data availability or loss or damage resulting from use. See [Met Éireann’s open data terms](https://www.met.ie/about-us/specialised-services/open-data).
