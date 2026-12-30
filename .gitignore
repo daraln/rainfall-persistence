@@ -1,0 +1,45 @@
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and code quality
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local datasets
+**/data/raw/
+**/data/processed/
+
+# Generated outputs
+outputs/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
