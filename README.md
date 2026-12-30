@@ -65,3 +65,11 @@ The source updates monthly. For an exact comparison, the CSV used here has SHA-2
 Copyright Met Éireann. Source: [met.ie](https://www.met.ie/) · [Ballyhaise daily data](https://data.gov.ie/dataset/ballyhaise-daily-data). The observations are published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 The download preserves the CSV unchanged. This analysis selects rainfall records, restores missing dates and derives daily classifications, statistics and charts. Met Éireann accepts no liability for errors, omissions, data availability or loss or damage resulting from use. See [Met Éireann’s open data terms](https://www.met.ie/about-us/specialised-services/open-data).
+
+## Licensing
+
+The [MIT licence](LICENSE) applies to the Python source files and the Python code in the notebook.
+
+Dara Callinan retains copyright in the original written analysis and visualisations (© 2026). These are excluded from the MIT licence. All rights reserved in those original contributions.
+
+The underlying Met Éireann observations remain available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [Data attribution](#data-attribution) for details.
